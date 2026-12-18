@@ -8,6 +8,7 @@ authors:
   given-names: Andrea
   orcid: https://orcid.org/0000-0002-3964-8360
 repository-code: https://github.com/0rC0/AD_OPLSDA
+doi: 10.5281/zenodo.25400129
 license: MIT
 preferred-citation:
   type: article
