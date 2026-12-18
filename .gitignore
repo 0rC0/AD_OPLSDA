@@ -1,4 +1,5 @@
+*/source_data/
 .ipynb_checkpoints/
-Rplots.pdf
+*.rds
+*.RData
 .Rhistory
-.RData
