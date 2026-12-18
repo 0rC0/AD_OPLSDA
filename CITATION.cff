@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: If you use this analysis code, please cite the accompanying preprint below.
+type: software
+title: 'AD_OPLSDA: OPLS-DA analysis of 7 T brain ¹H-MRS profiles'
+authors:
+- &id001
+  family-names: Dell’Orco
+  given-names: Andrea
+  orcid: https://orcid.org/0000-0002-3964-8360
+repository-code: https://github.com/0rC0/AD_OPLSDA
+license: MIT
+preferred-citation:
+  type: article
+  title: Neurochemical fingerprinting of the Alzheimer’s disease continuum using 7 T short-echo-time brain
+    single voxel ¹H-MRS
+  authors:
+  - *id001
+  - family-names: Göschel
+    given-names: Laura
+    orcid: https://orcid.org/0000-0001-6592-2493
+  - family-names: Riemann
+    given-names: Layla Tabea
+    orcid: https://orcid.org/0000-0001-5411-7288
+  - family-names: Aydin
+    given-names: Semiha
+    orcid: https://orcid.org/0000-0002-3328-2986
+  - family-names: Flöel
+    given-names: Agnes
+    orcid: https://orcid.org/0000-0002-1475-5872
+  - family-names: Tietze
+    given-names: Anna
+    orcid: https://orcid.org/0000-0002-2601-9055
+  - family-names: Scheel
+    given-names: Michael
+    orcid: https://orcid.org/0000-0002-3505-2914
+  - family-names: Fillmer
+    given-names: Ariane
+    orcid: https://orcid.org/0000-0003-3333-6603
+  journal: medRxiv
+  year: 2026
+  date-published: '2026-10-19'
+  doi: 10.64898/2026.10.16.26365733
+  url: https://www.medrxiv.org/content/10.64898/2026.10.16.26365733v1
+  notes: Preprint, version 1.
