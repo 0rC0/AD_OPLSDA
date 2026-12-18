@@ -5,6 +5,7 @@ Code for the paper:
 Andrea Dell’Orco et al., 2026.
 
 [![medRxiv DOI: 10.64898/2026.10.16.26365733](https://img.shields.io/badge/medRxiv-10.64898%2F2026.10.16.26365733-blue)](https://doi.org/10.64898/2026.10.16.26365733)
+[![Zenodo DOI: 10.5281/zenodo.25400129](https://zenodo.org/badge/DOI/10.5281/zenodo.25400129.svg)](https://doi.org/10.5281/zenodo.25400129)
 
 The study uses 7 T ¹H-MRS metabolite and macromolecule profiles with OPLS-DA to characterize the Alzheimer’s disease continuum, classify diagnostic groups, and identify relevant neurochemical features.
 
